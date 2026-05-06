@@ -63,12 +63,59 @@
         @yield('content')
     </main>
 
-    <footer class="footer">
-        <h1></h1>
+    {{-- ================= FOOTER ================= --}}
+    <footer class="footer-modern text-white mt-5">
+
+        <div class="container py-5">
+
+            <div class="row gy-4 footer-animate">
+
+                <!-- BRAND -->
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-2">Edukasi Digital</h5>
+                    <p class="text-light small mb-0">
+                        Platform pembelajaran interaktif tentang etika digital, keamanan online,
+                        dan pencegahan cyberbullying untuk generasi muda.
+                    </p>
+                </div>
+
+                <!-- HALAMAN / PAGES -->
+                <div class="col-md-4">
+                    <h6 class="fw-semibold mb-3">Halaman</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="{{ route('home') }}" class="text-light text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="{{ route('materi') }}" class="text-light text-decoration-none">Materi
+                                Pembelajaran</a></li>
+                        <li class="mb-2"><a href="{{ route('kuis') }}" class="text-light text-decoration-none">Quiz</a>
+                        </li>
+                        <li class="mb-2"><a href="{{ route('kuis.ranking') }}" class="text-light text-decoration-none">Ranking</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- INFO -->
+                <div class="col-md-4 text-md-end">
+                    <h6 class="fw-semibold mb-2">Informasi</h6>
+                    <p class="mb-1 small">© {{ date('Y') }} Edukasi Digital</p>
+                    <p class="mb-0 small text-light">
+                        Dibuat untuk pembelajaran & kesadaran digital
+                    </p>
+                </div>
+
+            </div>
+
+            <hr class="border-light opacity-25 my-4">
+
+            <div class="text-center small text-light footer-bottom-animate">
+                Stay safe on the internet 🌐
+            </div>
+
+        </div>
+
     </footer>
 
     @stack('scripts')
-    
+
 </body>
 
 </html>

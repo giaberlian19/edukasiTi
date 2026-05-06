@@ -50,7 +50,7 @@ class EdukasiController extends Controller
             ],
         ];
 
-        return view('pages.Home', array_merge(
+        return view('pages.index', array_merge(
             ['features' => $features],
             $this->getAboutData()
         ));
