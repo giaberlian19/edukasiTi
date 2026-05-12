@@ -1420,9 +1420,8 @@ body {
     font-family: 'Playfair Display', serif;
     font-size: 56px;
     font-weight: 900;
-    color: rgba(0, 0, 0, .06);
     line-height: 1;
-    margin-bottom: 12px;
+    margin-bottom: 12px;;
 }
 
 .step-title {
@@ -1547,47 +1546,6 @@ body {
     opacity: .85;
 }
 
-/* Michelle Halim */
-.michelle-spread {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0;
-    border: 1.5px solid var(--ink);
-    margin-bottom: 56px;
-}
-
-.michelle-content {
-    padding: 48px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-.michelle-visual {
-    background: #0d1a12;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 64px 48px;
-    position: relative;
-    overflow: hidden;
-    border-left: 1.5px solid var(--ink);
-}
-
-.michelle-visual::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(circle at 60% 50%, rgba(30, 120, 60, .25) 0%, transparent 70%);
-}
-
-.michelle-flag-big {
-    font-size: 120px;
-    position: relative;
-    z-index: 1;
-    filter: drop-shadow(0 0 40px rgba(60, 180, 80, .3));
-}
-
 .violation-list {
     margin: 20px 0;
     display: flex;
@@ -1668,19 +1626,12 @@ body {
         grid-template-columns: 1fr 1fr;
     }
 
-    .hana-spread,
-    .michelle-spread {
+    .hana-spread {
         grid-template-columns: 1fr;
     }
 
-    .hana-visual,
-    .michelle-visual {
+    .hana-visual {
         height: 200px;
-    }
-
-    .michelle-visual {
-        border-left: none;
-        border-top: 1.5px solid var(--ink);
     }
 
     .regulasi-row {
@@ -2086,26 +2037,6 @@ body {
     gap: 30px;
     align-items: stretch;
     /* penting biar tinggi ikut penuh */
-}
-
-/* kiri teks */
-.michelle-content {
-    flex: 1;
-}
-
-/* kanan gambar */
-.michelle-visual {
-    flex: 1;
-    display: flex;
-}
-
-/* INI KUNCINYA */
-.michelle-visual img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    /* biar penuh tanpa gepeng */
-    border-radius: 10px;
 }
 
 .footer-modern a {

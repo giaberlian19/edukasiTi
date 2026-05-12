@@ -8,7 +8,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    <link rel="stylesheet" href="{{ asset('build/assets/app-DEJHaPlW.css') }}">
+    <script src="{{ asset('build/assets/app-CvDZxnvo.js') }}"></script>
     @stack('styles')
 </head>
 
@@ -17,8 +18,8 @@
         <div class="container">
 
             <a class="navbar-brand d-flex align-items-center" href="{{ route('home') }}">
-                <img src="{{ asset('build/assets/img/logo-telkom.png') }}" alt="Telkom University" class="me-2"
-                    style="height: 45px;">
+                <img src="{{ asset('build/assets/img/logo-telkom-university.png') }}" alt="Telkom University"
+                    class="me-2" style="height: 45px;">
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
@@ -83,12 +84,16 @@
                 <div class="col-md-4">
                     <h6 class="fw-semibold mb-3">Halaman</h6>
                     <ul class="list-unstyled small">
-                        <li class="mb-2"><a href="{{ route('home') }}" class="text-light text-decoration-none">Home</a></li>
-                        <li class="mb-2"><a href="{{ route('materi') }}" class="text-light text-decoration-none">Materi
+                        <li class="mb-2"><a href="{{ route('home') }}"
+                                class="text-light text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="{{ route('materi') }}"
+                                class="text-light text-decoration-none">Materi
                                 Pembelajaran</a></li>
-                        <li class="mb-2"><a href="{{ route('kuis') }}" class="text-light text-decoration-none">Quiz</a>
+                        <li class="mb-2"><a href="{{ route('kuis') }}"
+                                class="text-light text-decoration-none">Quiz</a>
                         </li>
-                        <li class="mb-2"><a href="{{ route('kuis.ranking') }}" class="text-light text-decoration-none">Ranking</a>
+                        <li class="mb-2"><a href="{{ route('kuis.ranking') }}"
+                                class="text-light text-decoration-none">Ranking</a>
                         </li>
                     </ul>
                 </div>
@@ -102,7 +107,7 @@
                     </p>
                 </div>
 
-            </div>j
+            </div>
 
             <hr class="border-light opacity-25 my-4">
 

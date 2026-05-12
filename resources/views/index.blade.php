@@ -6,7 +6,7 @@
 
     {{-- ================= JUMBOTRON ================= --}}
     <section class="position-relative d-flex align-items-center text-white"
-        style="min-height: 90vh; background: url('{{ asset('build/assets/img/jumbotron.jpg') }}') center/cover no-repeat;">
+        style="min-height: 90vh; background: url('{{ asset('build/assets/img/jumbotron (2).jpg') }}') center/cover no-repeat;">
 
         {{-- Overlay --}}
         <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0,0,0,0.5);"></div>
@@ -87,7 +87,7 @@
                 {{-- Gambar --}}
                 <div class="col-md-6 text-center">
                     <div class="image-blob">
-                        <img src="{{ asset('build/assets/img/tentangweb.jpg') }}" class="img-fluid" alt="Ilustrasi">
+                        <img src="{{ asset('build/assets/img/dahsboad_img.jpg') }}" class="img-fluid" alt="Ilustrasi">
                     </div>
                 </div>
 

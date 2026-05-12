@@ -194,7 +194,7 @@
 
                         <div class="col-12 col-lg-9 text-center">
 
-                            <img src="{{ asset('build/assets/img/ilustrasi_bullying.png') }}"
+                            <img src="{{ asset('build/assets/img/ilustrasi_Cyberbullying.png') }}"
                                 class="img-fluid rounded shadow-sm w-100" alt="Ilustrasi Cyberbullying">
 
                             <div class="mt-2 text-muted small">
@@ -442,25 +442,25 @@
                 <div class="pelaporan-steps">
 
                     <div class="step">
-                        <div class="step-num">01</div>
+                        <div class="fw-bold display-3">01</div>
                         <div class="step-title">Dokumentasi</div>
                         <div class="step-desc">Kumpulkan screenshot & bukti</div>
                     </div>
 
                     <div class="step">
-                        <div class="step-num">02</div>
+                        <div class="fw-bold display-3">02</div>
                         <div class="step-title">Kominfo</div>
                         <div class="step-desc">Laporkan ke aduankonten.id</div>
                     </div>
 
                     <div class="step">
-                        <div class="step-num">03</div>
+                        <div class="fw-bold display-3">03</div>
                         <div class="step-title">Bareskrim</div>
                         <div class="step-desc">Proses hukum pidana</div>
                     </div>
 
                     <div class="step">
-                        <div class="step-num">04</div>
+                        <div class="fw-bold display-3">04</div>
                         <div class="step-title">KPAI</div>
                         <div class="step-desc">Pendampingan anak</div>
                     </div>
@@ -485,8 +485,8 @@
             {{-- Hana Kimura --}}
             <div class="hana-spread">
                 <div class="hana-visual">
-                    <img src="{{ asset('build/assets/img/hana_kimura.webp') }}" alt="Hana Kimura"
-                        class="img-fluid rounded shadow-sm">
+                    <img src="{{ asset('build/assets/img/hana_kimura.jpg') }}" alt="Hana Kimura"
+                        class="img-fluid w-100 rounded shadow-sm" style="max-height: 500px; object-fit: cover;">
                 </div>
 
                 <div class="hana-content">
@@ -527,15 +527,16 @@
             </div>
 
             {{-- Michelle Halim --}}
-            <div class="michelle-spread">
+            {{-- Michelle Halim (SAMA PERSIS seperti Hana) --}}
+            <div class="hana-spread"> <!-- Ganti ke hana-spread -->
+                <div class="hana-visual"> <!-- Ganti ke hana-visual -->
+                    <img src="{{ asset('build/assets/img/miachlea.png') }}" alt="Michelle Halim"
+                        class="img-fluid w-100 rounded shadow-sm" style="max-height: 500px; object-fit: cover;">
+                </div>
 
-                <!-- CONTENT kiri -->
-                <div class="michelle-content">
-
+                <div class="hana-content"> <!-- Ganti ke hana-content -->
                     <div class="hana-kicker">— Kasus Indonesia · 2025</div>
-
                     <div class="hana-name">Kasus Michelle Halim</div>
-
                     <div class="hana-year">
                         Selebgram &nbsp;·&nbsp; Doxing anak di bawah umur
                     </div>
@@ -557,15 +558,9 @@
                         "Influencer atau siapapun tidak kebal hukum di dunia digital. Menyebarkan foto anak
                         tanpa izin untuk merendahkan adalah kejahatan digital."
                     </div>
-
                 </div>
-
-                <!-- VISUAL kanan (dipindah seperti kamu mau) -->
-                <div class="michelle-visual">
-                    <img src="{{ asset('build/assets/img/michella2.webp') }}" alt="Michelle Halim">
-                </div>
-
             </div>
+
         </div>{{-- end studi-section --}}
 
         {{-- ================= CLOSING MODERN ================= --}}
