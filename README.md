@@ -61,6 +61,48 @@ Buka [http://127.0.0.1:8000](http://127.0.0.1:8000).
 Untuk pengembangan frontend dengan Vite, jalankan `npm run dev` di terminal
 terpisah.
 
+## Deploy ke Vercel
+
+Aplikasi Laravel memerlukan runtime PHP. Konfigurasi Vercel di proyek ini
+menggunakan Container runtime dengan FrankenPHP; konfigurasi tersebut dibangun
+dari `Dockerfile`, `Caddyfile`, dan `vercel.json` di root repositori.
+
+1. Push repositori ke GitHub, lalu import repositori tersebut ke Vercel.
+2. Pastikan project menggunakan Container runtime dan root directory-nya adalah
+   root repositori.
+3. Buat database MySQL eksternal yang dapat diakses dari Vercel. SQLite lokal
+   tidak cocok untuk deployment karena file di container tidak persisten dan
+   tidak dibagi antar-instance.
+4. Tambahkan environment variables berikut di Vercel untuk Production dan
+   Preview:
+
+   ```text
+   APP_KEY=<hasil php artisan key:generate --show>
+   APP_ENV=production
+   APP_DEBUG=false
+   APP_URL=<URL deployment>
+   DB_CONNECTION=mysql
+   DB_HOST=<host database>
+   DB_PORT=3306
+   DB_DATABASE=<nama database>
+   DB_USERNAME=<user database>
+   DB_PASSWORD=<password database>
+   LOG_CHANNEL=stderr
+   CACHE_STORE=array
+   SESSION_DRIVER=database
+   QUEUE_CONNECTION=sync
+   ```
+
+5. Jalankan `php artisan migrate --force` terhadap database eksternal sebelum
+   menggunakan fitur kuis dan ranking. Jangan menaruh `.env` atau kredensial
+   database di Git; `.dockerignore` mengecualikan file `.env` dari image.
+6. Deploy dari Vercel atau push commit baru ke branch yang terhubung.
+
+Build container lokal dapat diuji dengan `docker build -t edukasi-ti .`. Docker
+Desktop harus aktif. Vercel CLI dan autentikasi akun Vercel diperlukan untuk
+deploy dari terminal; push ke GitHub saja hanya memicu deployment otomatis jika
+repositori sudah dihubungkan ke project Vercel.
+
 ## Halaman
 
 | URL | Halaman |
