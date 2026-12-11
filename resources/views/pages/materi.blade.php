@@ -194,11 +194,11 @@
 
                         <div class="col-12 col-lg-9 text-center">
 
-                            <img src="{{ asset('build/assets/img/ilustrasi_Cyberbullying.png') }}"
-                                class="img-fluid rounded shadow-sm w-100" alt="Ilustrasi Cyberbullying">
+                            <img src="{{ asset('image/jumbotron.jpg') }}"
+                                class="img-fluid rounded shadow-sm w-100" alt="Foto siswa dalam kegiatan belajar">
 
                             <div class="mt-2 text-muted small">
-                                Ilustrasi cyberbullying di dunia digital — {{ date('Y') }}
+                                Foto siswa sebagai pengantar edukasi digital — {{ date('Y') }}
                             </div>
 
                         </div>
@@ -485,8 +485,7 @@
             {{-- Hana Kimura --}}
             <div class="hana-spread">
                 <div class="hana-visual">
-                    <img src="{{ asset('build/assets/img/hana_kimura.jpg') }}" alt="Hana Kimura"
-                        class="img-fluid w-100 rounded shadow-sm" style="max-height: 500px; object-fit: cover;">
+                    <span class="hana-flag-big" aria-hidden="true">🇯🇵</span>
                 </div>
 
                 <div class="hana-content">
@@ -530,8 +529,7 @@
             {{-- Michelle Halim (SAMA PERSIS seperti Hana) --}}
             <div class="hana-spread"> <!-- Ganti ke hana-spread -->
                 <div class="hana-visual"> <!-- Ganti ke hana-visual -->
-                    <img src="{{ asset('build/assets/img/miachlea.png') }}" alt="Michelle Halim"
-                        class="img-fluid w-100 rounded shadow-sm" style="max-height: 500px; object-fit: cover;">
+                    <span class="hana-flag-big" aria-hidden="true">🇮🇩</span>
                 </div>
 
                 <div class="hana-content"> <!-- Ganti ke hana-content -->

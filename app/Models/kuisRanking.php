@@ -6,8 +6,6 @@ use Illuminate\Database\Eloquent\Model;
 
 class KuisRanking extends Model
 {
-    protected $table = 'kuis_rankings';
-
     protected $fillable = [
         'nama',
         'skor',

@@ -8,8 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{{ asset('build/assets/app-DEJHaPlW.css') }}">
-    <script src="{{ asset('build/assets/app-CvDZxnvo.js') }}"></script>
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
     @stack('styles')
 </head>
 
@@ -18,8 +17,9 @@
         <div class="container">
 
             <a class="navbar-brand d-flex align-items-center" href="{{ route('home') }}">
-                <img src="{{ asset('build/assets/img/logo-telkom-university.png') }}" alt="Telkom University"
+                <img src="{{ asset('image/logo_telkom-removebg-preview.png') }}" alt="Telkom University"
                     class="me-2" style="height: 45px;">
+                <span class="fw-semibold">Telkom University</span>
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
